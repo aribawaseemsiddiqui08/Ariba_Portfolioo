@@ -1,14 +1,18 @@
 # Ariba Waseem Siddiqui — Career Portfolio
 
-A responsive, single-page career portfolio for the **Front-End Developer** pathway. Built with semantic HTML, CSS, and vanilla JavaScript.
+A responsive, single-page career portfolio for the **Front-End Developer** pathway, built with semantic HTML, CSS, and vanilla JavaScript.
+
+**Live Demo:** [ariba-portfolioo.vercel.app](https://ariba-portfolioo.vercel.app)
 
 ## Run locally
-1. Extract the ZIP archive.
-2. Open `index.html` in a modern browser, or open the folder in VS Code and use Live Server.
-3. Keep `index.html`, `style.css`, `script.js`, `resume.pdf` and the `images/` folder together, as shown in the file structure below.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/aribawaseemsiddiqui08/Ariba_Portfolioo.git
+   ```
+2. Open the folder and launch `index.html` in a modern browser (or use the Live Server extension in VS Code).
+3. Keep `index.html`, `style.css`, `script.js`, `resume.pdf`, and the `images/` folder together as shown below.
 
-## Portfolio modules
-The site contains all 12 modules in the Web Technologies project brief:
+## Portfolio sections
 1. Home and professional identity
 2. About me
 3. Career pathway
@@ -19,44 +23,30 @@ The site contains all 12 modules in the Web Technologies project brief:
 8. 6–12 month career roadmap
 9. Resume and professional profiles
 10. Learning journal
-11. Contact form with validation and truthful demo feedback
+11. Contact form with client-side validation
 12. Responsive navigation and site utilities
 
-## Interactions
+## Key features & interactions
 - Responsive mobile navigation with expanded/collapsed state.
-- Light/dark theme switch; preference is saved when browser storage is available.
-- Project category filters and an empty-results message.
-- Active navigation-section indication while scrolling.
-- Contact form required-field and email-format validation; field-level messages preserve entered values.
+- Light/dark theme switch with saved preference in browser storage when available.
+- Project category filters with an empty-results message.
+- Active navigation-section highlighting while scrolling.
+- Contact form required-field and email-format validation with field-level feedback (front-end demo only — messages are not sent or stored; direct email link is provided).
 - Back-to-top links and visible keyboard focus states.
 
-## Assets and content integrity
-- `ariba-portrait.webp` and `ariba-portrait.png` are based on the portrait supplied for this portfolio.
-- `resume.pdf` is a PDF export of the supplied updated resume.
-- Project preview images live in `images/`. Replace them with real screenshots when available.
-- Project descriptions are based on the supplied resume. Where an individual repository URL, screenshots, test report, or detailed challenge notes were not supplied, the site does not invent them.
-- The contact form is a demonstration only. It does not send or store messages; visitors are directed to the email link.
-
-## Before final submission
-- Review every case study and add your own specific implementation decisions, challenges, screenshots, and test evidence from the actual project files.
-- Replace GitHub profile links on projects with exact repository URLs where available.
-- Test the website in at least two browsers and at 360px, 768px and 1280px widths, and record the results.
-- Publish the site using an approved host (for example, GitHub Pages or Vercel) and add the real public portfolio URL to your LMS submission. This archive itself is not deployed and does not claim a public portfolio URL.
-- Prepare to explain the code and design decisions individually in the final demonstration/viva.
-
 ## File structure
-```
-Ariba_Portfolio/
-├── index.html     -> all page content (commented module by module)
-├── style.css      -> all styling, themes and responsive rules
-├── script.js      -> theme button, mobile menu, filters, nav highlight, form checking
+```text
+Ariba_Portfolioo/
+├── index.html     -> page structure and portfolio content
+├── style.css      -> styling, light/dark themes, and responsive layout
+├── script.js      -> theme toggle, mobile menu, filters, nav highlight, form validation
 ├── resume.pdf     -> downloadable resume
-├── images/        -> portrait and project preview / screenshot images
+├── images/        -> portrait and project preview images
 └── README.md
 ```
 
-## Recent design updates
-- Main visual palette: black, wine red, and white, with a theme toggle.
+## Design highlights
+- Main visual palette: black, wine red, and white, with a light/dark theme toggle.
 - Education and internship/leadership experience are presented in separate sections.
-- Projects are displayed as a clean, responsive gallery with category filters and individual case-study links.
-- All accent typography (name, headings, labels, navigation highlights and project links) uses wine red rather than bright red or pink.
+- Projects are displayed as a responsive gallery with category filters and case-study links.
+- Consistent wine-red accent typography across headings, labels, navigation highlights, and links.
